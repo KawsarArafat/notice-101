@@ -1,0 +1,58 @@
+{
+  "app": {
+    "title": "নোটিশ ১০১",
+    "stage2Preview": "থিম এবং ভাষার সেটিংস প্রস্তুত।"
+  },
+  "language": {
+    "change": "ভাষা পরিবর্তন করুন",
+    "english": "ইংরেজি",
+    "bangla": "বাংলা"
+  },
+  "theme": {
+    "change": "থিম পরিবর্তন করুন",
+    "system": "সিস্টেম",
+    "light": "লাইট",
+    "dark": "ডার্ক"
+  },
+  "common": {
+    "retry": "আবার চেষ্টা করুন"
+  },
+  "notices": {
+    "heading": "নোটিশ",
+    "filterAll": "সবগুলো",
+    "filterUnread": "অপঠিত",
+    "markAllRead": "সব নোটিশ পড়া হিসেবে চিহ্নিত করুন",
+    "categories": {
+      "classes": "ক্লাস",
+      "exams": "পরীক্ষা",
+      "general": "সাধারণ"
+    },
+    "read": "পড়া হয়েছে",
+    "unread": "অপঠিত",
+    "new": "নতুন",
+    "publishedAt": "প্রকাশিত: {time}",
+    "cardSemantics": "{title}। {category}। {status}। {time}",
+    "emptyIcon": "নোটিশ বোর্ড",
+    "emptyTitle": "এখনও কোনো নোটিশ নেই",
+    "emptyMessage": "নতুন নোটিশ এখানে দেখা যাবে।",
+    "caughtUp": "আপনি সব নোটিশ দেখেছেন",
+    "caughtUpMessage": "এখন কোনো অপঠিত নোটিশ নেই।",
+    "errorIcon": "সংযোগে সমস্যা",
+    "loadErrorTitle": "নোটিশ লোড করা যায়নি",
+    "loadErrorMessage": "সংযোগ যাচাই করে আবার চেষ্টা করুন।",
+    "refreshFailed": "নোটিশ হালনাগাদ করা যায়নি। আবার টেনে রিফ্রেশ করুন।",
+    "markReadFailed": "এই নোটিশটি সংরক্ষণ করা যায়নি।",
+    "markAllFailed": "নোটিশগুলো পড়া হিসেবে সংরক্ষণ করা যায়নি।",
+    "markReadSucceeded": "নোটিশটি পড়া হিসেবে চিহ্নিত হয়েছে।",
+    "markAllSucceeded": "সব নোটিশ পড়া হিসেবে চিহ্নিত হয়েছে।"
+  },
+  "debug": {
+    "title": "????? ??????????",
+    "hint": "????? ????????? ???????? ??????",
+    "failLoad": "??????? ??? ?????? ????",
+    "failSave": "??????? ??????? ?????? ????",
+    "delayLoad": "??????? ???? ? ??????? ?????? ????",
+    "emptyLoad": "?????????? ???? ????? ???",
+    "runLoad": "??????? ??? ?????"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "app": {
+    "title": "Notice 101",
+    "stage2Preview": "Theme and language settings are ready."
+  },
+  "language": {
+    "change": "Change language",
+    "english": "English",
+    "bangla": "Bangla"
+  },
+  "theme": {
+    "change": "Change theme",
+    "system": "System",
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "common": {
+    "retry": "Retry"
+  },
+  "notices": {
+    "heading": "Notices",
+    "filterAll": "All",
+    "filterUnread": "Unread",
+    "markAllRead": "Mark all read",
+    "categories": {
+      "classes": "Classes",
+      "exams": "Exams",
+      "general": "General"
+    },
+    "read": "Read",
+    "unread": "Unread",
+    "new": "New",
+    "publishedAt": "Published {time}",
+    "cardSemantics": "{title}. {category}. {status}. {time}",
+    "emptyIcon": "Notice board",
+    "emptyTitle": "No notices yet",
+    "emptyMessage": "New notices will appear here.",
+    "caughtUp": "You're all caught up",
+    "caughtUpMessage": "You have no unread notices.",
+    "errorIcon": "Connection error",
+    "loadErrorTitle": "Couldn't load notices",
+    "loadErrorMessage": "Check your connection and try again.",
+    "refreshFailed": "Couldn't refresh notices. Pull to try again.",
+    "markReadFailed": "Couldn't save this notice.",
+    "markAllFailed": "Couldn't mark notices as read.",
+    "markReadSucceeded": "Notice marked as read.",
+    "markAllSucceeded": "All notices marked as read."
+  },
+  "debug": {
+    "title": "Debug controls",
+    "hint": "One-time test options",
+    "failLoad": "Fail the next load",
+    "failSave": "Fail the next save",
+    "delayLoad": "Delay the next load by 5 seconds",
+    "emptyLoad": "Return an empty response next",
+    "runLoad": "Run next load"
+  }
+}
